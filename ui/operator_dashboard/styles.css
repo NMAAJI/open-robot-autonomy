@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: "Courier New", Courier, monospace;
+  background: linear-gradient(120deg, #f6f2e8, #e6eff5);
+  color: #1a1a1a;
+}
+
+.header {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #1a1a1a;
+  background: #fdf7ec;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  color: #4a4a4a;
+}
+
+.role label {
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.card {
+  border: 2px solid #1a1a1a;
+  background: #fffdf6;
+  padding: 14px;
+  box-shadow: 4px 4px 0 #1a1a1a;
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.content {
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px;
+  border: 1px solid #1a1a1a;
+  font-family: inherit;
+}
+
+button {
+  padding: 10px 12px;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:disabled {
+  background: #777;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #4a4a4a;
+}
+
+.footer {
+  padding: 12px 24px;
+  font-size: 0.85rem;
+  color: #4a4a4a;
+}

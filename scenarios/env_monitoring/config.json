@@ -1,0 +1,20 @@
+{
+  "name": "env_monitoring",
+  "description": "Environmental monitoring station with advisory-only telemetry.",
+  "expected_behavior": [
+    "Collect sensor metadata and advisory wiring plans",
+    "Expose read-only health summaries",
+    "Operate offline-first with optional fleet summaries"
+  ],
+  "safety_notes": [
+    "No actuator control",
+    "No GPIO writes without explicit opt-in",
+    "Human override always possible"
+  ],
+  "recommended_modules": [
+    "health_ai",
+    "log_ai",
+    "hardware_ai"
+  ],
+  "advisory_only": true
+}

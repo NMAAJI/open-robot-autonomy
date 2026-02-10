@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "decisions": {
+    "ai_placement": {
+      "requires_human_approval": true,
+      "auto_acceptable": false,
+      "human_lockable": true
+    },
+    "sensor_registration": {
+      "requires_human_approval": true,
+      "auto_acceptable": false,
+      "human_lockable": true
+    },
+    "dashboard_mode": {
+      "requires_human_approval": false,
+      "auto_acceptable": true,
+      "human_lockable": true
+    },
+    "fleet_registration": {
+      "requires_human_approval": true,
+      "auto_acceptable": false,
+      "human_lockable": true
+    }
+  },
+  "notes": "Advisory-only. Human override always possible."
+}

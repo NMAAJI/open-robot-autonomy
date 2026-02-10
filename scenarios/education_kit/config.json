@@ -1,0 +1,20 @@
+{
+  "name": "education_kit",
+  "description": "Classroom-ready advisory robotics kit configuration.",
+  "expected_behavior": [
+    "Guide safe sensor wiring via advisory plans",
+    "Expose local dashboard for human review",
+    "Operate without network dependencies"
+  ],
+  "safety_notes": [
+    "No hardware actuation",
+    "No GPIO writes without explicit opt-in",
+    "Human override always possible"
+  ],
+  "recommended_modules": [
+    "operator_dashboard",
+    "hardware_ai",
+    "documentation_ai"
+  ],
+  "advisory_only": true
+}

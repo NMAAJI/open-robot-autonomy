@@ -1,0 +1,20 @@
+{
+  "name": "research_rover",
+  "description": "Advisory research rover setup with proof and governance checks.",
+  "expected_behavior": [
+    "Generate advisory placement and sensor plans",
+    "Log decisions for audit and publication",
+    "Operate with local governance policies"
+  ],
+  "safety_notes": [
+    "No autonomous control loops",
+    "No actuator interfaces exposed",
+    "Human override always possible"
+  ],
+  "recommended_modules": [
+    "navigation_ai",
+    "policy_ai",
+    "governance_ai"
+  ],
+  "advisory_only": true
+}

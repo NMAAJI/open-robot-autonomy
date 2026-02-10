@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open Robot Autonomy - Operator Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>Operator Dashboard</h1>
+        <p class="subtitle">Advisory | No Autonomy | Local Only</p>
+      </div>
+      <div class="role">
+        <label for="roleSelect">Role</label>
+        <select id="roleSelect">
+          <option value="observer">Observer</option>
+          <option value="operator">Operator</option>
+          <option value="auditor">Auditor</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card" id="systemOverview">
+        <h2>System Overview</h2>
+        <div class="content" id="overviewContent">Loading…</div>
+      </section>
+
+      <section class="card" id="releaseMode">
+        <h2>Release Mode</h2>
+        <div class="content" id="releaseContent">Loading…</div>
+      </section>
+
+      <section class="card" id="healthScore">
+        <h2>Health Score</h2>
+        <div class="content" id="healthContent">Loading…</div>
+      </section>
+
+      <section class="card" id="advisorySummary">
+        <h2>Advisory Summary</h2>
+        <div class="content" id="advisoryContent">Loading…</div>
+      </section>
+
+      <section class="card" id="robotView">
+        <h2>Robot View</h2>
+        <div class="content" id="robotContent">Loading…</div>
+      </section>
+
+      <section class="card" id="fleetView">
+        <h2>Fleet View</h2>
+        <div class="content" id="fleetContent">Loading…</div>
+      </section>
+
+      <section class="card" id="governanceAudit">
+        <h2>Governance & Audit</h2>
+        <div class="content" id="governanceContent">Loading…</div>
+      </section>
+
+      <section class="card" id="documentationView">
+        <h2>Documentation</h2>
+        <div class="content" id="documentationContent">Loading…</div>
+      </section>
+
+      <section class="card" id="acknowledgeAction">
+        <h2>Acknowledge</h2>
+        <div class="content">
+          <label>Action Type</label>
+          <input id="ackAction" type="text" placeholder="memory_compaction" />
+          <label>Note (optional)</label>
+          <input id="ackNote" type="text" placeholder="Reviewed and approved." />
+          <button id="ackButton">Submit Acknowledgement</button>
+          <div class="hint" id="ackHint"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Advisory UI — no control, no execution.</footer>
+    <script src="/app.js"></script>
+  </body>
+</html>
